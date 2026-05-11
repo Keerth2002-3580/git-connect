@@ -1,9 +1,6 @@
 node_modules/
-.env
 .DS_Store
 dist/
-build/
+.env
+backend/config.php (if you want to keep db credentials private)
 *.log
-.vscode/
-.antigravity/
-.gemini/
